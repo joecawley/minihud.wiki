@@ -60,78 +60,78 @@
 
 ## Buried Treasure Components
 
-Desert Pyramid Main
+## Desert Pyramid Main
 
-Desert Pyramid Components
+## Desert Pyramid Components
 
-End City Main
+## End City Main
 
-End City Components
+## End City Components
 
-Igloo Main
+## Igloo Main
 
-Igloo Components
+## Igloo Components
 
-Jungle Temple Main
+## Jungle Temple Main
 
-Jungle Temple Components
+## Jungle Temple Components
 
-Mansion Main
+## Mansion Main
 
-Mansion Components
+## Mansion Components
 
-Mineshaft Main
+## Mineshaft Main
 
-Mineshaft Components
+## Mineshaft Components
 
-Nether Fortress Main
+## Nether Fortress Main
 
-Nether Fortress Components
+## Nether Fortress Components
 
-Nether Fossil Main
+## Nether Fossil Main
 
-Nether Fossil Components
+## Nether Fossil Components
 
-Ocean Monument Main
+## Ocean Monument Main
 
-Ocean Monument Components
+## Ocean Monument Components
 
-Ocean Ruin Main
+## Ocean Ruin Main
 
-Ocean Ruin Components
+## Ocean Ruin Components
 
-Pillager Outpost Main
+## Pillager Outpost Main
 
-Pillager Outpost Components
+## Pillager Outpost Components
 
-Ruined Portal Main
+## Ruined Portal Main
 
-Ruined Portal Components
+## Ruined Portal Components
 
-Shipwreck Main
+## Shipwreck Main
 
-Shipwreck Components
+## Shipwreck Components
 
-Stronghold Main
+## Stronghold Main
 
-Stronghold Components
+## Stronghold Components
 
-Trial Chambers Main
+## Trial Chambers Main
 
-Trial Chambers Components
+## Trial Chambers Components
 
-Village Main
+## Village Main
 
-Village Components
+## Village Components
 
-Witch Hut Main
+## Witch Hut Main
 
-Witch Hut Components
+## Witch Hut Components
 
-Trail Ruins Main
+## Trail Ruins Main
 
-Trail Ruins Components
+## Trail Ruins Components
 
-Unknown Main
+## Unknown Main
 
-Unknown Components
+## Unknown Components
